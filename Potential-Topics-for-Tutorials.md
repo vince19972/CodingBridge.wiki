@@ -1,0 +1,20 @@
+- ### What is text editor?
+  - **Content:** 
+    - What can editors do basically? 
+    - Why using text editor? How's it different from web editor in tutorials?
+    - How to use text editors?
+    - List of different editors
+  - **Purpose:** 
+    - Beginners get intimidated by editors, because: 
+        - there's too many choices of editors
+        - not familiar with interface
+        - unclear of the advantages of using local editors
+
+- ### What can programming languages do?
+  - **Content:**
+    - Real-world examples of applications
+  - **Purpose:** 
+    - Provide beginner motivation to set goals to achieve
+  - **Feature:** 
+    - Different types for UI designers, graphic designers, painters, dancers and more
+    - Tech stack applied by each examples
