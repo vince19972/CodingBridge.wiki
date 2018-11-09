@@ -1,8 +1,9 @@
 - ### What is text editor?
   - **Content:** 
-    - What can editors do basically? 
+    - What can editors do? 
     - Why using text editor? How's it different from web editor in tutorials?
     - How to use text editors?
+        - Basic and useful features and tips
     - List of different editors
   - **Purpose:** 
     - Beginners get intimidated by editors, because: 
@@ -17,4 +18,36 @@
     - Provide beginner motivation to set goals to achieve
   - **Feature:** 
     - Different types for UI designers, graphic designers, painters, dancers and more
-    - Tech stack applied by each examples
+    - Tech stack applied of each examples
+
+- ### What's HTML document structure tags?
+  - **Content:** 
+    - Introduction to <html>, <head>, <body> and <DOCTYPE> tags
+    - Where to put CSS and JS file
+  - **Problem:** 
+    - Different examples may put <script> tags in different position, and different meta tags in <head>. This inconsistent variation gets beginner confused, which should be avoided.  
+  - **Feature:** 
+    - Visualization of links to script and style files (in hierarchy of sequences)
+    - Definition of document structure tags
+
+- ### What's function?
+  - **Content:** 
+    - Syntax of function in detail
+    - Different types of functions in JS
+  - **Problem:** 
+    - It's easy to be confused by various forms of functions
+    - Learners have no idea which part of the function is predefined rule, and which is user defined
+    - Parameters and function as parameter is especially confusing
+  - **Feature:** 
+    - TBD
+
+- ### What's abstraction?
+  - **Content:** 
+    - Process of abstraction
+    - Advantage of abstraction
+  - **Problem:** 
+    - Concept of abstraction too abstract to be easily understood 
+  - **Feature:** 
+    - Step by step visualization of abstraction
+      - variable & function
+    - Brief intro to concept of DRY
