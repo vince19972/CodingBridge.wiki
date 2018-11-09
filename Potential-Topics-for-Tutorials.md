@@ -45,10 +45,10 @@
 
 - ### What's HTML document structure tags?
   - **Content:** 
-    - Introduction to <html>, <head>, <body> and <DOCTYPE> tags
+    - Introduction to `<html>`, `<head>`, `<body>` and `<DOCTYPE>` tags
     - Where to put CSS and JS file
   - **Problem:** 
-    - Different examples may put <script> tags in different position, and different meta tags in <head>. This inconsistent variation gets beginner confused, which should be avoided.  
+    - Different examples may put `<script>` tags in different position, and different meta tags in <head>. This inconsistent variation gets beginner confused, which should be avoided.  
   - **Goal:** 
     - Clear demonstration of the hierarchy, connections and purpose of each structural tags
   - **Feature:** 
