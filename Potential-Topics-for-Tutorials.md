@@ -1,13 +1,14 @@
 ## Table of Contents:
 
 - ### [Topics](#topics)
-  - [What is text editor?](#what-is-text-editor)
-  - [What can programming languages do?](#what-can-programming-languages-do)
-  - [What's HTML document structure tags?](#what's-HTML-document-structure-tags)
-  - [What's function?](#what's-function)
-  - [What's abstraction?](#what's-abstraction)
-  - [How to read documents?](#how-to-read-documents)
-  - [What is API?](#what-is-API)
+  - [ ] [What is text editor?](#what-is-text-editor)
+  - [ ] [What can programming languages do?](#what-can-programming-languages-do)
+  - [ ] [What's HTML document structure tags?](#what's-HTML-document-structure-tags)
+  - [ ] [What's function?](#what's-function)
+  - [ ] [What's abstraction?](#what's-abstraction)
+  - [ ] [How to read documents?](#how-to-read-documents)
+  - [ ] [What is API?](#what-is-API)
+  - [ ] [What's terminal?](#what-is-terminal)
 
 ## Topics:
 
@@ -101,3 +102,16 @@
     - To define what API is clearly and to eliminate beginners uncertainty to the term
   - **Feature:** 
     - *TBD*
+
+- ### What is terminal?
+  - **Content:**
+    - Visualization of relationship between terminal, OS and GUI
+    - Advantages and necessity of using terminal
+  - **Problem:**
+    - Using terminal is frightening to beginners
+    - *TBD*
+  - **Goal:**
+    - Help beginners get comfortable with executing basic commands in terminal
+  - **Feature:** 
+    - Basic commands
+    - Useful tips
