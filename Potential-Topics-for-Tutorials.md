@@ -3,12 +3,14 @@
 - ### [Topics](#topics)
   - [ ] [What is text editor?](#what-is-text-editor)
   - [ ] [What can programming languages do?](#what-can-programming-languages-do)
-  - [ ] [What's HTML document structure tags?](#what's-HTML-document-structure-tags)
-  - [ ] [What's function?](#what's-function)
-  - [ ] [What's abstraction?](#what's-abstraction)
+  - [ ] [What's HTML document structure tags?](#whats-HTML-document-structure-tags)
+  - [ ] [What's function?](#whats-function)
+  - [ ] [What's abstraction?](#whats-abstraction)
   - [ ] [How to read documents?](#how-to-read-documents)
   - [ ] [What is API?](#what-is-API)
   - [ ] [What's terminal?](#what-is-terminal)
+  - [ ] [How to build everything from scratch?](#how-to-build-everything-from-scratch)
+  - [ ] [How to debug?](#how-to-debug)
 
 ## Topics:
 
@@ -115,3 +117,24 @@
   - **Feature:** 
     - Basic commands
     - Useful tips
+
+- ### How to build everything from scratch?
+  - **Content:**
+    - *TBD*
+  - **Problem:**
+    - *TBD*
+  - **Goal:**
+    - *TBD*
+  - **Feature:** 
+    - *TBD*
+
+- ### How to debug
+  - **Content:**
+    - *TBD*
+  - **Problem:**
+    - *TBD*
+  - **Goal:**
+    - *TBD*
+  - **Feature:** 
+    - *TBD*
+
