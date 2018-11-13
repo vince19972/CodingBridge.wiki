@@ -4,5 +4,5 @@ This is entry page for project development status, future roadmap and more infor
 
 ## Major Milestones
 
-- [1.0: Basic ICM Supplementary Resource](https://github.com/vince19972/CodingBridge/wiki/1.0:-Basic-ICM-Supplementary-Resource) - 🏗*In Progress*
+- [1.0: Prototype with One Topic Covered](https://github.com/vince19972/CodingBridge/wiki/1.0:-Prototype-with-One-Topic-Covered) - 🏗*In Progress*
 - 2.0: Basic Front-end Development
